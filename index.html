@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- ═══════════════════════════════════════════════════════════════
+       EDIT №1 — YOUR PAGE TITLE & DESCRIPTION (shows up on Google)
+       ═══════════════════════════════════════════════════════════════ -->
+  <title>Alex Doe — Full-Stack Developer</title>
+  <meta name="description" content="Portfolio of Alex Doe, a full-stack developer building fast, reliable web applications.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ══════════════ NAVIGATION ══════════════ -->
+  <header class="nav" id="top">
+    <div class="nav-inner container">
+      <!-- EDIT №2 — Your name / logo text -->
+      <a href="#top" class="nav-logo"><span class="accent">&lt;</span>alexdoe<span class="accent">/&gt;</span></a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact" class="nav-cta">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Switch color theme" title="Switch theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+        </button>
+        <button class="nav-burger" id="navBurger" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ══════════════ HERO ══════════════ -->
+    <section class="hero container">
+      <p class="hero-hello mono reveal">Hi, my name is</p>
+
+      <!-- EDIT №3 — Your name and what you do -->
+      <h1 class="hero-name reveal">Alex Doe.</h1>
+      <h2 class="hero-tagline reveal">I build things for the web.</h2>
+
+      <!-- EDIT №4 — The rotating words in the terminal line (also see js/main.js, EDIT №A) -->
+      <p class="hero-terminal mono reveal"><span class="accent">$</span> whoami<span class="terminal-cursor">▊</span></p>
+      <p class="hero-typed mono reveal" aria-live="polite"><span id="typed"></span></p>
+
+      <!-- EDIT №5 — Short intro paragraph -->
+      <p class="hero-blurb reveal">
+        I'm a full-stack developer who turns ideas into fast, reliable web applications.
+        Currently focused on building accessible, human-friendly products.
+      </p>
+
+      <div class="hero-cta reveal">
+        <a class="btn btn-solid" href="#projects">See my work</a>
+        <a class="btn btn-ghost" href="#contact">Get in touch</a>
+      </div>
+    </section>
+
+    <!-- ══════════════ ABOUT ══════════════ -->
+    <section class="section container" id="about">
+      <h2 class="section-title reveal"><span class="mono accent section-num">01.</span> About me</h2>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <!-- EDIT №6 — Your story. 2–3 short paragraphs beat one wall of text. -->
+          <p>
+            Hello! I'm Alex, a developer based in Berlin. I enjoy building software that lives on the
+            internet — from small marketing sites to full products with databases, auth and APIs.
+          </p>
+          <p>
+            My journey started with a "how do websites work?" rabbit hole and never really ended.
+            These days I work across the stack: crafting interfaces in the browser, designing APIs,
+            and keeping the database honest.
+          </p>
+          <p>Technologies I've been working with recently:</p>
+          <!-- EDIT №7 — Quick tech list -->
+          <ul class="about-list mono">
+            <li>JavaScript (ES2023)</li>
+            <li>Python</li>
+            <li>Java</li>
+            <li>SQL &amp; PostgreSQL</li>
+            <li>HTML &amp; CSS</li>
+            <li>Node.js</li>
+          </ul>
+        </div>
+        <div class="about-photo reveal">
+          <!-- EDIT №8 — Replace with your photo: <img src="img/me.jpg" alt="Photo of Alex Doe"> -->
+          <div class="photo-frame" role="img" aria-label="Portrait placeholder">
+            <svg viewBox="0 0 24 24" width="72" height="72" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"/></svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════ SKILLS ══════════════ -->
+    <section class="section container" id="skills">
+      <h2 class="section-title reveal"><span class="mono accent section-num">02.</span> Skills</h2>
+      <!-- EDIT №9 — Your skill groups. Add/remove freely; each .skill-tag is one pill. -->
+      <div class="skills-grid">
+        <div class="skill-card reveal">
+          <h3>Frontend</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">HTML5</span><span class="skill-tag">CSS3</span>
+            <span class="skill-tag">JavaScript</span><span class="skill-tag">Responsive design</span>
+            <span class="skill-tag">Accessibility</span>
+          </div>
+        </div>
+        <div class="skill-card reveal">
+          <h3>Backend</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Python</span><span class="skill-tag">Java</span>
+            <span class="skill-tag">Node.js</span><span class="skill-tag">REST APIs</span>
+          </div>
+        </div>
+        <div class="skill-card reveal">
+          <h3>Data</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">SQL</span><span class="skill-tag">PostgreSQL</span>
+            <span class="skill-tag">Data modeling</span>
+          </div>
+        </div>
+        <div class="skill-card reveal">
+          <h3>Tools</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Git &amp; GitHub</span><span class="skill-tag">Linux</span>
+            <span class="skill-tag">VS Code</span><span class="skill-tag">Figma</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════ PROJECTS ══════════════ -->
+    <section class="section container" id="projects">
+      <h2 class="section-title reveal"><span class="mono accent section-num">03.</span> Projects</h2>
+      <div class="projects-grid">
+
+        <!-- EDIT №10 — Each <article> is one project card. Copy/paste to add more. -->
+        <article class="project-card reveal">
+          <div class="project-top">
+            <svg class="project-folder" viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></svg>
+            <div class="project-links">
+              <a href="#" aria-label="Source code on GitHub"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.91c.58.1.79-.25.79-.55v-2.1c-3.2.7-3.87-1.36-3.87-1.36-.53-1.32-1.28-1.68-1.28-1.68-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.75 2.7 1.25 3.35.95.1-.74.4-1.25.72-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.38-5.25 5.67.41.35.77 1.04.77 2.1v3.11c0 .3.2.66.8.55A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5Z"/></svg></a>
+              <a href="#" aria-label="Live demo"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6"/><path d="M10 14 21 3"/></svg></a>
+            </div>
+          </div>
+          <h3 class="project-title">Trailhead</h3>
+          <p class="project-desc">
+            A hiking-route planner that turns GPX files into shareable trip pages with elevation
+            profiles, weather and packing lists. Built as a PWA — works offline on the trail.
+          </p>
+          <div class="project-tags mono">
+            <span>JavaScript</span><span>Leaflet</span><span>PWA</span>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-top">
+            <svg class="project-folder" viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></svg>
+            <div class="project-links">
+              <a href="#" aria-label="Source code on GitHub"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.91c.58.1.79-.25.79-.55v-2.1c-3.2.7-3.87-1.36-3.87-1.36-.53-1.32-1.28-1.68-1.28-1.68-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.75 2.7 1.25 3.35.95.1-.74.4-1.25.72-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.38-5.25 5.67.41.35.77 1.04.77 2.1v3.11c0 .3.2.66.8.55A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5Z"/></svg></a>
+              <a href="#" aria-label="Live demo"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6"/><path d="M10 14 21 3"/></svg></a>
+            </div>
+          </div>
+          <h3 class="project-title">Ledgerline</h3>
+          <p class="project-desc">
+            A privacy-first budgeting app. Bank CSV imports, rule-based auto-categorisation and
+            monthly reports — all data stays in the browser via IndexedDB.
+          </p>
+          <div class="project-tags mono">
+            <span>Python</span><span>Flask</span><span>SQLite</span>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-top">
+            <svg class="project-folder" viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></svg>
+            <div class="project-links">
+              <a href="#" aria-label="Source code on GitHub"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.91c.58.1.79-.25.79-.55v-2.1c-3.2.7-3.87-1.36-3.87-1.36-.53-1.32-1.28-1.68-1.28-1.68-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.75 2.7 1.25 3.35.95.1-.74.4-1.25.72-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.38-5.25 5.67.41.35.77 1.04.77 2.1v3.11c0 .3.2.66.8.55A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5Z"/></svg></a>
+              <a href="#" aria-label="Live demo"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6"/><path d="M10 14 21 3"/></svg></a>
+            </div>
+          </div>
+          <h3 class="project-title">Queryosity</h3>
+          <p class="project-desc">
+            An interactive SQL playground for beginners: write queries against sample datasets and
+            watch the result table, query plan and row counts update live.
+          </p>
+          <div class="project-tags mono">
+            <span>SQL</span><span>Java</span><span>Spring Boot</span>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ══════════════ EXPERIENCE ══════════════ -->
+    <section class="section container" id="experience">
+      <h2 class="section-title reveal"><span class="mono accent section-num">04.</span> Experience</h2>
+      <!-- EDIT №11 — Each .timeline-item is one job / school / milestone. -->
+      <ol class="timeline">
+        <li class="timeline-item reveal">
+          <span class="timeline-dot" aria-hidden="true"></span>
+          <p class="timeline-date mono">2024 — Present</p>
+          <h3>Freelance Web Developer</h3>
+          <p>Building websites and small web apps for clients — from landing pages to inventory tools backed by SQL databases.</p>
+        </li>
+        <li class="timeline-item reveal">
+          <span class="timeline-dot" aria-hidden="true"></span>
+          <p class="timeline-date mono">2023 — 2024</p>
+          <h3>Programming Studies</h3>
+          <p>Full-stack curriculum: HTML, CSS, JavaScript, SQL, Python and Java. Graduated with a capstone project used by real users.</p>
+        </li>
+        <li class="timeline-item reveal">
+          <span class="timeline-dot" aria-hidden="true"></span>
+          <p class="timeline-date mono">2022</p>
+          <h3>First line of code</h3>
+          <p>Wrote <code class="mono">console.log("hello world")</code> — and it printed. There was no turning back.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ══════════════ CONTACT ══════════════ -->
+    <section class="section container section-contact" id="contact">
+      <h2 class="section-title reveal"><span class="mono accent section-num">05.</span> Get in touch</h2>
+      <p class="contact-blurb reveal">
+        <!-- EDIT №12 — Contact text -->
+        My inbox is always open — whether you have a project, a question, or just want to say hi.
+      </p>
+      <!-- EDIT №13 — Put YOUR email address in the href below -->
+      <a class="btn btn-solid btn-big reveal" href="mailto:hello@example.com">Say hello</a>
+
+      <!-- EDIT №14 — Your social links -->
+      <div class="contact-socials reveal">
+        <a href="https://github.com/" aria-label="GitHub"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.91c.58.1.79-.25.79-.55v-2.1c-3.2.7-3.87-1.36-3.87-1.36-.53-1.32-1.28-1.68-1.28-1.68-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.75 2.7 1.25 3.35.95.1-.74.4-1.25.72-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.38-5.25 5.67.41.35.77 1.04.77 2.1v3.11c0 .3.2.66.8.55A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5Z"/></svg></a>
+        <a href="https://www.linkedin.com/" aria-label="LinkedIn"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05a3.74 3.74 0 0 1 3.37-1.85c3.6 0 4.27 2.37 4.27 5.46ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56ZM22.22 0H1.77A1.75 1.75 0 0 0 0 1.73v20.54A1.75 1.75 0 0 0 1.77 24h20.45A1.76 1.76 0 0 0 24 22.27V1.73A1.76 1.76 0 0 0 22.22 0Z"/></svg></a>
+        <a href="https://x.com/" aria-label="X / Twitter"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M18.9 1.15h3.68l-8.04 9.19L24 22.85h-7.41l-5.8-7.58-6.64 7.58H.47l8.6-9.83L0 1.15h7.59l5.24 6.93Zm-1.29 19.5h2.04L6.49 3.24H4.3Z"/></svg></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <!-- EDIT №15 — Footer credit. You may remove the template link, but leaving it is appreciated! -->
+    <p class="mono">Built with the <a href="#">Devfolio template</a> · No frameworks, just HTML/CSS/JS</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

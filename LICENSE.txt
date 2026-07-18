@@ -1,0 +1,16 @@
+Devfolio Template License
+
+Copyright (c) 2026. All rights reserved.
+
+You MAY:
+- Use this template to build and publish your own personal or commercial
+  portfolio website(s), modified or unmodified.
+- Use it for client work (one license per end product).
+
+You MAY NOT:
+- Resell, redistribute, sublicense, or repackage this template (or a
+  modified version of it) as a template, theme, or starter kit —
+  whether for free or for payment.
+- Claim authorship of the original template.
+
+This template is provided "as is", without warranty of any kind.
